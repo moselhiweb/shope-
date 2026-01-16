@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calm Red Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- LEFT: Products -->
+    <div class="left-panel">
+      <div class="topbar">
+        <div class="brand">
+          <div class="brand-logo">R</div>
+          <div class="brand-text">
+            <h1>Calm Red Store</h1>
+            <span>Eye-friendly ecommerce interface</span>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button id="themeToggle" class="theme-toggle" title="Toggle theme">
+            <span class="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search products..."
+        />
+      </div>
+
+      <!-- Main categories: clothing, electronics, home, care -->
+      <div class="categories" id="categories">
+        <button class="pill active" data-category="all">All</button>
+        <button class="pill" data-category="clothing">Clothing</button>
+        <button class="pill" data-category="electronics">Electronics</button>
+        <button class="pill" data-category="home">Home</button>
+        <button class="pill" data-category="care">Care</button>
+        <button class="pill" data-category="accessories">Accessories</button>
+      </div>
+
+      <div class="products-section">
+        <div class="section-header">
+          <h2>Products</h2>
+          <span id="resultsCount">0 products</span>
+        </div>
+        <div class="products-grid" id="productsGrid">
+          <!-- JS will render products here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Cart -->
+    <div class="right-panel">
+      <div class="cart-header">
+        <h2>Your cart</h2>
+        <div class="cart-badge">
+          <span>🛒</span>
+          <span id="cartCount">0 items</span>
+        </div>
+      </div>
+      <div class="cart-list" id="cartList">
+        <p class="cart-empty">
+          Your cart is empty. Add some products from the left.
+        </p>
+      </div>
+
+      <div class="summary-card">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="summarySubtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery</span>
+          <span id="summaryDelivery">$4.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Discount</span>
+          <span id="summaryDiscount">-$0.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span id="summaryTotal">$4.00</span>
+        </div>
+        <button class="checkout-btn">
+          Proceed to checkout
+          <span>↗</span>
+        </button>
+        <p class="note">Demo frontend only. No real payments.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Details Modal -->
+  <div id="productModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="productDetails">
+        <!-- Product details will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
